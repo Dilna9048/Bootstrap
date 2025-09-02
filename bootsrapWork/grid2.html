@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid System Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #68b0f3;
+      min-height: 100vh;
+    }
+
+    .container {
+      border: 3px solid #007bff;
+      padding: 20px;
+      width: 80%;
+      max-width: 900px;
+      background: #15cdee;
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+      
+    }
+
+    .col {
+      flex: 1;
+      border: 2px solid rgb(78, 18, 243);
+      text-align: center;
+      padding: 15px 0;
+      background: #f5f2fa;
+    }
+
+    /* Example wider column */
+    .col-8 {
+      flex: 8;
+    }
+    .col-2 {
+      flex: 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Row 1 -->
+    <div class="row">
+      <div class="col">Column</div>
+      <div class="col">Column</div>
+      <div class="col">Column</div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row">
+      <div class="col">Column</div>
+      <div class="col-8 col">Column (Wider)</div>
+      <div class="col">Column</div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="row">
+      <div class="col">Column</div>
+      <div class="col">Column</div>
+      <div class="col">Column</div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="row">
+      <div class="col">Column</div>
+      <div class="col">Column</div>
+      <div class="col">Column</div>
+    </div>
+  </div>
+</body>
+</html>
